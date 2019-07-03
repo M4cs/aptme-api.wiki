@@ -19,7 +19,7 @@ import requests
 import json
 
 res = requests.get('https://aptme.io/api/top').content
-print(json.loads(res)
+print(json.loads(res))
 ```
 
 <hr>
