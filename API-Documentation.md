@@ -47,5 +47,5 @@ import requests
 import json
 
 res = requests.get('https://aptme.io/api/package2json?repo=https://apt.securarepo.io').content
-print(json.loads(res)
+print(json.loads(res))
 ```
